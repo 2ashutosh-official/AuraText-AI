@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "611236805429",
+    "project_id": "aura-99c5e",
+    "storage_bucket": "aura-99c5e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611236805429:android:fd7c4254f6bd66347aea7c",
+        "android_client_info": {
+          "package_name": "com.project.auratextai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjvxZSO6Mc_k1f--mhYjkOHL9XXwhGkl0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
